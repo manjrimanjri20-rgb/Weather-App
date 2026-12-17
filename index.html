@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App | Web Design Mini Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>Weather App</h1>
+      <p>Kisi bhi city ka live mausam dekhein</p>
+    </header>
+
+    <form class="search" id="searchForm">
+      <input type="text" id="cityInput" placeholder="City ka naam likhein, jaise Lucknow" autocomplete="off" required>
+      <button type="submit" id="searchBtn">Search</button>
+    </form>
+
+    <div class="unit-toggle" role="group" aria-label="Temperature unit">
+      <button type="button" class="unit-btn active" data-unit="C">°C</button>
+      <button type="button" class="unit-btn" data-unit="F">°F</button>
+    </div>
+
+    <p class="message" id="message" role="status"></p>
+
+    <section class="card hidden" id="weatherCard" aria-live="polite">
+      <div class="card-top">
+        <div>
+          <h2 id="cityName">--</h2>
+          <p id="condition">--</p>
+          <p class="date" id="dateText">--</p>
+        </div>
+        <div class="icon" id="weatherIcon">--</div>
+      </div>
+
+      <div class="temp" id="temp">--</div>
+
+      <div class="details">
+        <div class="detail">
+          <span class="label">Feels like</span>
+          <span class="value" id="feels">--</span>
+        </div>
+        <div class="detail">
+          <span class="label">Humidity</span>
+          <span class="value" id="humidity">--</span>
+        </div>
+        <div class="detail">
+          <span class="label">Wind speed</span>
+          <span class="value" id="wind">--</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="app-footer">
+      Made by Manjri Dubey &amp; Mohd Akram Taha Siddique &middot; Data: Open-Meteo API
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
